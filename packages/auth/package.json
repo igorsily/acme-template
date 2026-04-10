@@ -1,0 +1,27 @@
+{
+  "name": "@acme/auth",
+  "type": "module",
+  "exports": {
+    ".": {
+      "default": "./src/index.ts"
+    },
+    "./*": {
+      "default": "./src/*.ts"
+    }
+  },
+  "scripts": {
+    "check-types": "tsc -b"
+  },
+  "dependencies": {
+    "@acme/db": "workspace:*",
+    "@acme/env": "workspace:*",
+    "better-auth": "catalog:",
+    "ioredis": "^5.4.2",
+    "dotenv": "catalog:",
+    "zod": "catalog:"
+  },
+  "devDependencies": {
+    "@acme/config": "workspace:*",
+    "typescript": "catalog:"
+  }
+}

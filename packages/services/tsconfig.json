@@ -1,0 +1,9 @@
+{
+  "extends": "@acme/config/tsconfig.base.json",
+  "compilerOptions": {
+    "composite": true,
+    "outDir": "dist",
+    "declaration": true,
+    "strictNullChecks": true
+  }
+}
